@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez la Coopérative agricole AGRI-TOGO. Formulaire de contact direct, adresse, téléphone et localisation à Lomé Golfe 1.">
+  <title>Contact - Coopérative AGRI-TOGO</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="../index.html" class="logo-container" aria-label="AGRI-TOGO Accueil">
+        <div class="logo-icon"><i data-lucide="sprout"></i></div>
+        <div class="logo-text">AGRI-<span>TOGO</span></div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+          <li><a href="produits.html" class="nav-link">Nos Produits</a></li>
+          <li><a href="actualites.html" class="nav-link">Actualités</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer le thème" title="Passer au mode sombre"><i data-lucide="moon"></i></button>
+        <button id="hamburger-btn" class="theme-toggle-btn" style="display: none;" aria-label="Ouvrir le menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contactez la Coopérative AGRI-TOGO</h1>
+        <p>Une question sur nos produits ou un partenariat ? Écrivez-nous dès maintenant.</p>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section class="container contact-container reveal">
+      
+      <!-- INFORMATIONS DE CONTACT & ADRESSE -->
+      <div class="contact-info">
+        <span class="badge"><i data-lucide="phone-call"></i> Nos Coordonnées</span>
+        <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">Restons en contact</h2>
+        
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="map-pin"></i></div>
+          <div class="info-text">
+            <h4>Siège Social</h4>
+            <p>Quartier Bè, Commune Golfe 1, Lomé, Togo</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="phone"></i></div>
+          <div class="info-text">
+            <h4>Téléphone / WhatsApp</h4>
+            <p>+228 90 12 34 56 / +228 98 76 54 32</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="mail"></i></div>
+          <div class="info-text">
+            <h4>Adresse Email</h4>
+            <p>contact@agritogo-coop.tg</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="clock"></i></div>
+          <div class="info-text">
+            <h4>Heures d'ouverture</h4>
+            <p>Lundi – Vendredi : 08h00 – 17h30<br>Samedi : 08h00 – 13h00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULAIRE DE CONTACT VALIDÉ EN JS -->
+      <div class="contact-form-wrapper">
+        <h2 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.8rem;">Envoyer un message</h2>
+        
+        <!-- Alerte Succès JS -->
+        <div id="form-success-alert" class="alert-success" role="alert"></div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Nom complet *</label>
+            <input type="text" id="name" class="form-input" placeholder="Ex: Jean Koffi">
+            <span class="error-msg">Le nom est obligatoire.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Adresse Email *</label>
+            <input type="email" id="email" class="form-input" placeholder="Ex: jean.koffi@gmail.com">
+            <span class="error-msg">Veuillez entrer une adresse email valide.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">Sujet de votre demande *</label>
+            <select id="subject" class="form-select">
+              <option value="">-- Sélectionnez un sujet --</option>
+              <option value="Achat en gros / Commande">Achat en gros / Commande de produits</option>
+              <option value="Demande de partenariat">Demande de partenariat / ONG</option>
+              <option value="Adhésion à la coopérative">Adhésion de nouveau membre</option>
+              <option value="Autre demande">Autre information</option>
+            </select>
+            <span class="error-msg">Le sujet est obligatoire.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Votre Message *</label>
+            <textarea id="message" class="form-textarea" rows="5" placeholder="Décrivez votre besoin ou votre demande..."></textarea>
+            <span class="error-msg">Le message doit contenir au moins 10 caractères.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message <i data-lucide="send"></i></button>
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>AGRI-TOGO</h4>
+        <p>Coopérative agricole engagée pour le développement rural, la sécurité alimentaire et la valorisation des producteurs togolais.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="produits.html">Nos produits</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Zones d'intervention</h4>
+        <ul class="footer-links">
+          <li><i data-lucide="map-pin"></i> Région Maritime (Tsévié, Aného)</li>
+          <li><i data-lucide="map-pin"></i> Région des Plateaux (Kpalimé, Atakpamé)</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><i data-lucide="mail"></i> contact@agritogo-coop.tg</p>
+        <p><i data-lucide="phone"></i> +228 90 12 34 56</p>
+        <p><i data-lucide="building"></i> Siège : Lomé, Golfe 1, Togo</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Coopérative AGRI-TOGO. Réalisé dans le cadre du projet académique ADN Golfe 1.</p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

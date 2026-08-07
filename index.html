@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coopérative AGRI-TOGO - Valorisation des produits agricoles locaux (Maïs, Manioc, Ananas, Produits transformés) des régions Maritime et Plateaux du Togo.">
+  <title>Accueil - Coopérative AGRI-TOGO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-container" aria-label="AGRI-TOGO Accueil">
+        <div class="logo-icon"><i data-lucide="sprout"></i></div>
+        <div class="logo-text">AGRI-<span>TOGO</span></div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Accueil</a></li>
+          <li><a href="pages/a-propos.html" class="nav-link">À propos</a></li>
+          <li><a href="pages/produits.html" class="nav-link">Nos Produits</a></li>
+          <li><a href="pages/actualites.html" class="nav-link">Actualités</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer le thème" title="Passer au mode sombre"><i data-lucide="moon"></i></button>
+        <button id="hamburger-btn" class="theme-toggle-btn" style="display: none;" aria-label="Ouvrir le menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge"><i data-lucide="leaf"></i> Coopérative Agricole du Togo</span>
+        <h1 class="hero-title">L'Excellence de la Terre Togolaise à votre portée</h1>
+        <p class="hero-slogan">Regroupement de producteurs passionnés des régions Maritime et Plateaux pour une agriculture durable, équitable et responsable.</p>
+        <div class="hero-buttons">
+          <a href="pages/produits.html" class="btn btn-primary">Découvrir nos produits <i data-lucide="shopping-bag"></i></a>
+          <a href="pages/contact.html" class="btn btn-secondary">Devenir Partenaire <i data-lucide="handshake"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHIFFRES CLÉS / STATS -->
+    <section class="stats-section reveal">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon"><i data-lucide="users"></i></div>
+            <div class="stat-number">+1 500</div>
+            <div class="stat-label">Membres Producteurs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i data-lucide="map-pin"></i></div>
+            <div class="stat-number">2</div>
+            <div class="stat-label">Régions Clés (Maritime & Plateaux)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i data-lucide="package-check"></i></div>
+            <div class="stat-number">12+</div>
+            <div class="stat-label">Produits Bio & Transformés</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i data-lucide="shield-check"></i></div>
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Commerce Équitable</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APERÇU PRODUITS POPULAIRES -->
+    <section class="products-section container reveal">
+      <h2 class="section-title">Produits Phares de la Coopérative</h2>
+      <p class="section-subtitle">Découvrez une sélection de nos meilleures récoltes et produits transformés avec soin.</p>
+      
+      <div class="products-grid">
+        <!-- Produit 1 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/MaïsJauneBiologique.jpg" alt="Maïs Jaune Biologique Togo" loading="lazy">
+            <span class="product-tag"><i data-lucide="wheat"></i> Céréales</span>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Maïs Jaune Biologique</h3>
+            <p class="product-desc">Grain séché naturellement au soleil, idéal pour les farines traditionnelles et la consommation directe.</p>
+            <div class="product-footer">
+              <span class="product-origin"><i data-lucide="map-pin"></i> Région Maritime</span>
+              <a href="pages/produits.html" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir plus <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 2 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/Ananas Pain de Sucre.jpg" alt="Ananas Pain de Sucre Togo" loading="lazy">
+            <span class="product-tag"><i data-lucide="citrus"></i> Fruits</span>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Ananas Pain de Sucre</h3>
+            <p class="product-desc">Fruit extra sucré et juteux réputé pour sa chair blanche savoureuse d'une qualité exceptionnelle.</p>
+            <div class="product-footer">
+              <span class="product-origin"><i data-lucide="map-pin"></i> Région des Plateaux</span>
+              <a href="pages/produits.html" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir plus <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 3 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/Gari Supérieur Extra-Fin.jpg" alt="Gari Supérieur Extra-Fin Togo" loading="lazy">
+            <span class="product-tag"><i data-lucide="package"></i> Transformés</span>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Gari Supérieur de Manioc</h3>
+            <p class="product-desc">Semoule de manioc torréfiée de façon artisanale, croquante et riche en fibres minérales.</p>
+            <div class="product-footer">
+              <span class="product-origin"><i data-lucide="map-pin"></i> Région Maritime</span>
+              <a href="pages/produits.html" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir plus <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DERNIÈRES ACTUALITÉS -->
+    <section class="container reveal" style="padding-bottom: 5rem;">
+      <h2 class="section-title">Actualités & Événements</h2>
+      <p class="section-subtitle">Suivez la vie de notre coopérative, nos participations aux foires et nos formations agricoles.</p>
+
+      <div class="news-grid">
+        <!-- Actu 1 -->
+        <article class="news-card">
+          <img src="images/actualité/Grande Foire Internationale des Produits Locaux à Tsévié.jpg" alt="Grande Foire Internationale des Produits Locaux à Tsévié" class="news-img" style="height: 180px; width: 100%; object-fit: cover;">
+          <div class="news-body">
+            <span class="news-date"><i data-lucide="calendar"></i> 12 Août 2026 • Foire Agricole</span>
+            <h3 class="news-title">Participation à la Foire Internationale de Tsévié</h3>
+            <p class="news-excerpt">AGRI-TOGO présentera ses produits transformés et tiendra un stand d'échanges avec les acheteurs régionaux.</p>
+            <a href="pages/actualites.html" style="font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">Lire l'article <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Actu 2 -->
+        <article class="news-card">
+          <img src="images/actualité/Formation des agriculteurs aux pratiques d'agro-écologie.jpg" alt="Formation des agriculteurs aux pratiques d'agro-écologie" class="news-img" style="height: 180px; width: 100%; object-fit: cover;">
+          <div class="news-body">
+            <span class="news-date"><i data-lucide="calendar"></i> 28 Juillet 2026 • Formation</span>
+            <h3 class="news-title">Atelier sur le compostage biologique à Kpalimé</h3>
+            <p class="news-excerpt">Plus de 80 membres producteurs formés aux techniques modernes de fertilisation naturelle sans intrants chimiques.</p>
+            <a href="pages/actualites.html" style="font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">Lire l'article <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Actu 3 -->
+        <article class="news-card">
+          <img src="images/actualité/Inauguration de la nouvelle unité d'extraction de jus.jpg" alt="Inauguration de la nouvelle unité d'extraction de jus" class="news-img" style="height: 180px; width: 100%; object-fit: cover;">
+          <div class="news-body">
+            <span class="news-date"><i data-lucide="calendar"></i> 15 Juin 2026 • Innovation</span>
+            <h3 class="news-title">Inauguration de la nouvelle unité d'extraction de jus</h3>
+            <p class="news-excerpt">Une récolte record de 45 tonnes d'ananas de qualité export réalisée grâce au soutien de nos réseaux de partenaires.</p>
+            <a href="pages/actualites.html" style="font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">Lire l'article <i data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align: center;">
+        <a href="pages/actualites.html" class="btn btn-outline">Toutes nos actualités <i data-lucide="arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION CONTACT -->
+    <section style="background-color: var(--primary-light); padding: 4rem 0; text-align: center;">
+      <div class="container reveal">
+        <h2 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 2rem;">Vous souhaitez acheter en gros ou devenir partenaire ?</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+          Grossistes, restaurateurs, ONG ou particuliers : contactez notre équipe commerciale pour bénéficier de tarifs préférentiels.
+        </p>
+        <a href="pages/contact.html" class="btn btn-primary">Nous contacter directement <i data-lucide="mail"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>AGRI-TOGO</h4>
+        <p>Coopérative agricole engagée pour le développement rural, la sécurité alimentaire et la valorisation des producteurs togolais.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/produits.html">Nos produits</a></li>
+          <li><a href="pages/actualites.html">Actualités</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Zones d'intervention</h4>
+        <ul class="footer-links">
+          <li><i data-lucide="map-pin"></i> Région Maritime (Tsévié, Aného)</li>
+          <li><i data-lucide="map-pin"></i> Région des Plateaux (Kpalimé, Atakpamé)</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><i data-lucide="mail"></i> contact@agritogo-coop.tg</p>
+        <p><i data-lucide="phone"></i> +228 90 12 34 56</p>
+        <p><i data-lucide="building"></i> Siège : Lomé, Golfe 1, Togo</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Coopérative AGRI-TOGO. Réalisé dans le cadre du projet académique ADN Golfe 1.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
